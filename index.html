@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>Prakriti Weather</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <div class="overlay"></div>
+
+  <!-- HEADER -->
+
+  <header class="header">
+
+    <div class="logo-section">
+
+      <h1 class="logo">
+        Prakriti
+      </h1>
+
+      <p class="tagline">
+Experience AI-Powered Smart Weather Intelligence.      </p>
+
+    </div>
+
+    <div class="search-box">
+
+      <input
+        type="text"
+        id="cityInput"
+        placeholder="Search city, village or town..."
+        autocomplete="off"
+      >
+
+      <button id="searchBtn">
+        Search
+      </button>
+
+      <div
+        id="suggestions"
+        class="suggestions-box"
+      ></div>
+
+    </div>
+
+  </header>
+
+  <!-- MAIN CONTENT -->
+
+  <main class="main-container">
+
+    <!-- HERO WEATHER CARD -->
+
+    <section class="hero-card glass">
+
+      <!-- LEFT -->
+
+      <div class="weather-left">
+
+        <div class="live-badge">
+          Live Weather
+        </div>
+
+        <h1 id="cityName">
+          Lucknow
+        </h1>
+
+        <p id="dateTime">
+          Loading...
+        </p>
+
+        <div class="temp-row">
+
+          <h2 id="temperature">
+            --°C
+          </h2>
+
+          <img
+            id="weatherIcon"
+            src=""
+            alt="Weather Icon"
+          >
+
+        </div>
+
+        <p id="weatherCondition">
+          Sunny
+        </p>
+
+      </div>
+
+      <!-- RIGHT -->
+
+      <div class="weather-right">
+
+        <div class="info-card">
+
+          <span>
+            💨 Wind
+          </span>
+
+          <h3 id="wind">
+            -- km/h
+          </h3>
+
+        </div>
+
+        <div class="info-card">
+
+          <span>
+            💧 Humidity
+          </span>
+
+          <h3 id="humidity">
+            --%
+          </h3>
+
+        </div>
+
+        <div class="info-card">
+
+          <span>
+            🌫 AQI
+          </span>
+
+          <h3 id="aqi">
+            --
+          </h3>
+
+        </div>
+
+        <div class="info-card">
+
+          <span>
+            🌡 Feels Like
+          </span>
+
+          <h3 id="feelsLike">
+            --°C
+          </h3>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- FORECAST SECTION -->
+
+    <section class="forecast-section glass">
+
+      <div class="section-header">
+
+        <h2>
+          7 Day Forecast
+        </h2>
+
+      </div>
+
+      <div
+        id="forecastContainer"
+        class="forecast-container"
+      >
+      </div>
+
+    </section>
+
+  </main>
+<!-- PLACES TO VISIT -->
+
+<section class="places-section">
+
+  <div class="places-header">
+
+    <h2>
+      Places You Can Visit
+    </h2>
+
+    <p>
+      Recommended destinations based on current weather conditions
+    </p>
+
+  </div>
+
+  <div class="places-container">
+
+    <!-- CARD 1 -->
+    <div class="place-card">
+      <img src="https://images.unsplash.com/photo-1547453155-df6ad7a9e8d6?q=80&w=1631&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+      <div class="place-content">
+        <h3>Uttrakhand</h3>
+        <p>Perfect weather for spiritual activities.</p>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="place-card">
+      <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?q=80&w=1200&auto=format&fit=crop">
+      <div class="place-content">
+        <h3>Jaipur</h3>
+        <p>Best time for forts and sightseeing.</p>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="place-card">
+      <img src="https://images.unsplash.com/photo-1564329494258-3f72215ba175?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+      <div class="place-content">
+        <h3>Guwahati</h3>
+        <p>Pleasant climate for lake visits.</p>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="place-card">
+      <img src="https://images.unsplash.com/photo-1593779509800-5c927227db13?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+      <div class="place-content">
+        <h3>Kerala</h3>
+        <p>Enjoy greenery and nature trips.</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+
+    <div class="footer-top">
+
+      <div class="footer-brand">
+
+        <h2>
+          Prakriti
+        </h2>
+
+        <p>
+          Intelligent weather platform providing
+          accurate forecasts, modern UI experience
+          and seamless access across all devices.
+        </p>
+
+      </div>
+
+      <div class="footer-contact">
+
+        <h3>
+          Contact
+        </h3>
+
+        <p>
+          shivamrawat@gmail.com
+        </p>
+
+        <p>
+          +91 96438 66316
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+      <p>
+        © 2026 Prakriti. All Rights Reserved.
+      </p>
+
+      <p>
+        Crafted with ❤️ by SR IT Solution Limited
+      </p>
+
+    </div>
+
+  </footer>
+
+  <script
+    type="module"
+    src="script.js"
+  ></script>
+
+</body>
+
+</html>
